@@ -1,0 +1,90 @@
+{
+  "metadata": {
+    "taxYear": "2025/26",
+    "lastUpdated": "2025-04-06"
+  },
+  "events": [
+    {
+      "date": "2025-04-06",
+      "title": "Start of Tax Year 2025/26",
+      "description": "New tax year begins. New rates and allowances take effect.",
+      "category": "general"
+    },
+    {
+      "date": "2025-04-19",
+      "title": "PAYE & NIC Payment Due",
+      "description": "Final PAYE/NIC payment for 2024/25 tax year (non-electronic).",
+      "category": "paye"
+    },
+    {
+      "date": "2025-05-31",
+      "title": "P60 Distribution Deadline",
+      "description": "Employers must provide P60s to employees for 2024/25.",
+      "category": "paye"
+    },
+    {
+      "date": "2025-07-06",
+      "title": "P11D Submission Deadline",
+      "description": "Forms P11D and P11D(b) due for 2024/25 benefits in kind.",
+      "category": "paye"
+    },
+    {
+      "date": "2025-07-31",
+      "title": "Second Payment on Account",
+      "description": "Second self-assessment payment on account for 2024/25 due.",
+      "category": "self-assessment"
+    },
+    {
+      "date": "2025-10-05",
+      "title": "Self Assessment Registration",
+      "description": "Deadline to register for self assessment if newly self-employed in 2024/25.",
+      "category": "self-assessment"
+    },
+    {
+      "date": "2025-10-31",
+      "title": "Paper Tax Return Deadline",
+      "description": "Paper self-assessment returns for 2024/25 must be filed.",
+      "category": "self-assessment"
+    },
+    {
+      "date": "2026-01-31",
+      "title": "Online Tax Return & Payment",
+      "description": "Online self-assessment filing and balancing payment deadline for 2024/25. First payment on account for 2025/26 also due.",
+      "category": "self-assessment"
+    },
+    {
+      "date": "2026-03-01",
+      "title": "Corporation Tax Payment (Oct year-end)",
+      "description": "CT payment due for companies with 31 May year-end (9 months + 1 day).",
+      "category": "corporation-tax"
+    },
+    {
+      "date": "2026-04-05",
+      "title": "End of Tax Year 2025/26",
+      "description": "Last day of the current tax year. Review tax planning opportunities.",
+      "category": "general"
+    },
+    {
+      "date": "2026-04-06",
+      "title": "Start of Tax Year 2026/27",
+      "description": "New tax year begins.",
+      "category": "general"
+    },
+    {
+      "date": "2026-07-31",
+      "title": "Second Payment on Account",
+      "description": "Second self-assessment payment on account for 2025/26 due.",
+      "category": "self-assessment"
+    }
+  ],
+  "vatQuarters": [
+    { "quarter": "Q1", "periodEnd": "2025-06-30", "deadline": "2025-08-07" },
+    { "quarter": "Q2", "periodEnd": "2025-09-30", "deadline": "2025-11-07" },
+    { "quarter": "Q3", "periodEnd": "2025-12-31", "deadline": "2026-02-07" },
+    { "quarter": "Q4", "periodEnd": "2026-03-31", "deadline": "2026-05-07" }
+  ],
+  "payeDates": {
+    "monthlyDeadline": "22nd of each month (electronic) / 19th (non-electronic)",
+    "note": "PAYE, NIC and Student Loan deductions due to HMRC"
+  }
+}

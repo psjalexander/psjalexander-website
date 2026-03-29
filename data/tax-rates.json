@@ -1,0 +1,73 @@
+{
+  "metadata": {
+    "taxYear": "2025/26",
+    "lastUpdated": "2025-04-06",
+    "source": "HMRC"
+  },
+  "personalAllowance": {
+    "standard": 12570,
+    "taperThreshold": 100000,
+    "note": "Reduced by \u00a31 for every \u00a32 earned above \u00a3100,000"
+  },
+  "incomeTax": {
+    "england": [
+      { "band": "Personal Allowance", "from": 0, "to": 12570, "rate": 0 },
+      { "band": "Basic Rate", "from": 12571, "to": 50270, "rate": 20 },
+      { "band": "Higher Rate", "from": 50271, "to": 125140, "rate": 40 },
+      { "band": "Additional Rate", "from": 125141, "to": null, "rate": 45 }
+    ]
+  },
+  "corporationTax": [
+    { "band": "Small Profits Rate", "from": 0, "to": 50000, "rate": 19 },
+    { "band": "Marginal Relief", "from": 50001, "to": 250000, "rate": "19-25" },
+    { "band": "Main Rate", "from": 250001, "to": null, "rate": 25 }
+  ],
+  "capitalGainsTax": {
+    "annualExemption": 3000,
+    "rates": {
+      "basicRate": { "residential": 18, "other": 10 },
+      "higherRate": { "residential": 24, "other": 20 }
+    }
+  },
+  "dividendTax": {
+    "allowance": 500,
+    "rates": [
+      { "band": "Basic Rate", "rate": 8.75 },
+      { "band": "Higher Rate", "rate": 33.75 },
+      { "band": "Additional Rate", "rate": 39.35 }
+    ]
+  },
+  "nationalInsurance": {
+    "employeeClass1": {
+      "primaryThreshold": 12570,
+      "upperEarningsLimit": 50270,
+      "mainRate": 8,
+      "additionalRate": 2
+    },
+    "employerClass1": {
+      "secondaryThreshold": 5000,
+      "rate": 15
+    },
+    "class2": {
+      "weeklyRate": 3.45,
+      "smallProfitsThreshold": 12570
+    },
+    "class4": {
+      "lowerProfitsLimit": 12570,
+      "upperProfitsLimit": 50270,
+      "mainRate": 6,
+      "additionalRate": 2
+    }
+  },
+  "vat": {
+    "standard": 20,
+    "reduced": 5,
+    "zero": 0,
+    "registrationThreshold": 90000,
+    "deregistrationThreshold": 88000
+  },
+  "pensionAnnualAllowance": 60000,
+  "pensionLifetimeAllowance": "Abolished",
+  "marriageAllowance": 1260,
+  "blindPersonsAllowance": 3070
+}

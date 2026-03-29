@@ -1,0 +1,66 @@
+{
+  "metadata": {
+    "budgetDate": "2025-10-30",
+    "title": "Autumn Budget 2025",
+    "chancellor": "Rachel Reeves",
+    "lastUpdated": "2025-11-01"
+  },
+  "highlights": [
+    {
+      "category": "Employment",
+      "title": "Employer NIC Increase",
+      "summary": "Employer National Insurance rate rises from 13.8% to 15%. The secondary threshold reduced from \u00a39,100 to \u00a35,000 from April 2025.",
+      "effectiveDate": "April 2025",
+      "impact": "significant"
+    },
+    {
+      "category": "Capital Gains",
+      "title": "CGT Rate Increases",
+      "summary": "Lower CGT rate on non-residential assets rises from 10% to 18%. Higher rate rises from 20% to 24%. Residential property rates unchanged at 18%/24%.",
+      "effectiveDate": "30 October 2024",
+      "impact": "significant"
+    },
+    {
+      "category": "Inheritance Tax",
+      "title": "IHT Threshold Freeze Extended",
+      "summary": "The nil-rate band (\u00a3325,000) and residence nil-rate band (\u00a3175,000) frozen until April 2030. Agricultural and business property relief reforms from April 2026.",
+      "effectiveDate": "April 2025",
+      "impact": "moderate"
+    },
+    {
+      "category": "Business",
+      "title": "Corporation Tax Roadmap",
+      "summary": "Main rate of Corporation Tax capped at 25% for the duration of this Parliament. Small profits rate remains at 19%.",
+      "effectiveDate": "Current",
+      "impact": "neutral"
+    },
+    {
+      "category": "VAT",
+      "title": "VAT on Private School Fees",
+      "summary": "VAT at 20% to be applied to private school fees from January 2025.",
+      "effectiveDate": "January 2025",
+      "impact": "moderate"
+    },
+    {
+      "category": "Personal Tax",
+      "title": "Income Tax Thresholds",
+      "summary": "Personal allowance (\u00a312,570) and higher rate threshold (\u00a350,270) remain frozen until April 2028.",
+      "effectiveDate": "Current",
+      "impact": "moderate"
+    },
+    {
+      "category": "Minimum Wage",
+      "title": "National Living Wage Increase",
+      "summary": "National Living Wage (21+) increases to \u00a312.21 per hour from April 2025. 18-20 rate rises to \u00a310.00.",
+      "effectiveDate": "April 2025",
+      "impact": "moderate"
+    },
+    {
+      "category": "Pensions",
+      "title": "Pension Schemes and IHT",
+      "summary": "Unused pension funds and death benefits to be included in estates for IHT purposes from April 2027.",
+      "effectiveDate": "April 2027",
+      "impact": "significant"
+    }
+  ]
+}

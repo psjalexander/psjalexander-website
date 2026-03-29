@@ -1,0 +1,105 @@
+=====================================================
+  HOW TO UPDATE THE PSJ ALEXANDER WEBSITE DATA
+=====================================================
+
+This guide explains how to update the tax rates,
+key dates, and budget summary on the website.
+
+All updatable data lives in the "data" folder as
+simple text files (JSON format). You only need a
+basic text editor (e.g., Notepad, TextEdit) to
+make changes.
+
+IMPORTANT: After editing, save the file and refresh
+the website in your browser to see the changes.
+
+-----------------------------------------------------
+1. TAX RATES — data/tax-rates.json
+-----------------------------------------------------
+
+Open tax-rates.json and update the numbers:
+
+• Tax Year: Change "taxYear" to e.g. "2026/27"
+• Last Updated: Change "lastUpdated" to today's date
+  (format: YYYY-MM-DD, e.g. "2026-04-06")
+• Income Tax bands: Update the "from", "to" and
+  "rate" numbers
+• Corporation Tax: Same approach
+• Capital Gains Tax: Update rates and annual exemption
+• Dividend Tax: Update allowance and rates
+• National Insurance: Update thresholds and rates
+• VAT: Update rates and registration threshold
+
+EXAMPLE — Changing the basic rate threshold:
+  BEFORE: { "band": "Basic Rate", "from": 12571, "to": 50270, "rate": 20 }
+  AFTER:  { "band": "Basic Rate", "from": 12571, "to": 52000, "rate": 20 }
+
+-----------------------------------------------------
+2. KEY DATES — data/tax-calendar.json
+-----------------------------------------------------
+
+Open tax-calendar.json to update deadlines:
+
+• To change a date: Update the "date" field
+  (format: YYYY-MM-DD)
+• To change the description: Update "title" and
+  "description" fields
+• To add a new event, copy an existing block and
+  modify it:
+
+  {
+    "date": "2026-01-31",
+    "title": "Your Event Title",
+    "description": "Description of the event",
+    "category": "self-assessment"
+  }
+
+  Categories: "self-assessment", "paye",
+  "corporation-tax", "general"
+
+• VAT quarters: Update periodEnd and deadline dates
+• Don't forget commas between items (but NOT after
+  the last item in a list)
+
+-----------------------------------------------------
+3. BUDGET SUMMARY — data/budget-summary.json
+-----------------------------------------------------
+
+Open budget-summary.json after each Budget:
+
+• Update "budgetDate", "title", "chancellor" and
+  "lastUpdated" in the metadata section
+• For each highlight, set:
+  - "category": The area (e.g. "Business Tax")
+  - "title": Short headline
+  - "summary": A sentence or two explaining the change
+  - "effectiveDate": When it takes effect
+  - "impact": "significant", "moderate", or "neutral"
+    (this controls the colour of the tag)
+
+• To add a new item, copy an existing block and modify
+• To remove an item, delete the entire block between
+  { and }, including the comma before or after it
+
+-----------------------------------------------------
+TROUBLESHOOTING
+-----------------------------------------------------
+
+If the website shows "currently being updated":
+1. Check you saved the file
+2. Open the file in a browser — if it shows an error,
+   you may have a typo (missing comma, extra comma,
+   missing quote mark)
+3. Use a JSON validator website to check the file:
+   paste the contents and it will highlight errors
+
+GOLDEN RULES:
+• Always use double quotes " " not single quotes ' '
+• Numbers don't need quotes (e.g., 20 not "20")
+  EXCEPT when the value contains text (e.g., "19-25")
+• Don't put a comma after the last item in a list
+• Keep the file structure the same — just change values
+• Make a backup before editing
+
+For help, contact your web administrator.
+=====================================================
